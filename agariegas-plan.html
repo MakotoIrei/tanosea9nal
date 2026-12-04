@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東江ガス 月額プランのご提案</title>
+<meta name="description" content="株式会社東江ガス様への、2027年1月からの月額プランのご提案です（閲覧にはパスワードが必要です）。">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="東江ガス 月額プランのご提案">
+<meta property="og:description" content="2027年1月からの月額プランのご提案です（閲覧にはパスワードが必要です）。">
+<meta property="og:image" content="https://tanosea9nal.com/hokamaru.png">
+<meta property="og:url" content="https://tanosea9nal.com/agariegas-plan.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#09195C;--navy2:#142E9A;--gold:#F5C842;--gold-dk:#b8920f;--bg:#eef1f6;--text:#1a1a2e;--sub:#5a6175;--line:#dfe3ec;--ok:#1b8c3a;--radius:14px}
+body{font-family:'Noto Sans JP',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-text-size-adjust:100%}
+#login-screen{display:flex;align-items:center;justify-content:center;min-height:100vh;background:linear-gradient(135deg,var(--navy),var(--navy2))}
+.lb{background:#fff;border-radius:10px;padding:44px 36px;width:90%;max-width:400px;text-align:center;box-shadow:0 8px 32px rgba(0,0,0,.25)}
+.lb h1{color:var(--navy);font-size:1.3rem;margin-bottom:4px}
+.lb .sub{color:var(--sub);font-size:.85rem;margin-bottom:22px}
+.lb input{width:100%;padding:14px 16px;border:2px solid #ddd;border-radius:6px;font-size:1rem;font-family:inherit;outline:none}
+.lb input:focus{border-color:var(--navy)}
+.lb button{width:100%;padding:14px;background:var(--navy);color:#fff;border:none;border-radius:6px;font-size:1rem;font-weight:700;cursor:pointer;margin-top:14px;font-family:inherit}
+.lerr{color:#d32f2f;font-size:.85rem;margin-top:12px;display:none}
+#app{display:none}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1.5px,transparent 1.5px);background-size:18px 18px}
+.hero-in{position:relative;max-width:1120px;margin:0 auto;padding:36px 28px 30px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.hero .eyebrow{font-size:.85rem;letter-spacing:.08em;color:var(--gold);font-weight:700}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:900;line-height:1.35;margin:6px 0 10px}
+.hero p{font-size:clamp(.95rem,1.6vw,1.1rem);opacity:.92}
+.chars{display:flex;align-items:flex-end;gap:4px;flex-shrink:0}
+.chars img{display:block}
+.chars .a{height:150px}.chars .h{height:140px}
+.logout{position:absolute;top:12px;right:14px;z-index:2;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);padding:4px 12px;border-radius:4px;font-size:.75rem;cursor:pointer;font-family:inherit}
+main{max-width:1120px;margin:0 auto;padding:8px 20px 60px}
+section{margin-top:34px}
+h2{font-size:clamp(1.2rem,2.4vw,1.5rem);font-weight:900;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:6px;height:1.2em;background:var(--gold);border-radius:3px}
+.lead{color:var(--sub);margin:-6px 0 16px;font-size:.95rem}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pillar{background:#fff;border-radius:var(--radius);padding:20px;border-top:5px solid var(--navy)}
+.pillar .num{display:inline-block;background:var(--navy);color:var(--gold);font-weight:900;border-radius:20px;padding:0 12px;font-size:.85rem}
+.pillar h3{font-size:1.25rem;margin:8px 0 4px;color:var(--navy)}
+.pillar p{font-size:.92rem;color:var(--sub)}
+.pillar .ex{margin-top:8px;font-size:.86rem;background:#f6f8fc;border-radius:8px;padding:8px 10px;color:var(--text)}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.course{background:#fff;border-radius:var(--radius);padding:22px 20px 20px;border:2px solid var(--line);display:flex;flex-direction:column;position:relative}
+.course.rec{border:3px solid var(--gold);box-shadow:0 10px 28px rgba(9,25,92,.16)}
+.badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--navy);font-weight:900;font-size:.85rem;padding:3px 16px;border-radius:20px;white-space:nowrap}
+.course .name{font-size:1rem;font-weight:700;color:var(--sub);text-align:center}
+.course .price{font-size:2.2rem;font-weight:900;color:var(--navy);text-align:center;line-height:1.2;margin-top:2px}
+.course .price small{font-size:.9rem;font-weight:700;color:var(--sub)}
+.course .value{text-align:center;font-size:.88rem;background:#fff8dc;color:#6b5200;border-radius:8px;padding:6px 8px;margin:10px 0 6px;font-weight:700}
+.course .catch{text-align:center;font-size:.92rem;color:var(--text);margin-bottom:10px;min-height:3em}
+.course ul{list-style:none;border-top:1px solid var(--line)}
+.course li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.course li .k{color:var(--sub)}
+.course li .v{font-weight:700;text-align:right;white-space:nowrap}
+.course li .v.no{color:#b9bfcc;font-weight:400}
+.course li .v.yes{color:var(--ok);font-size:1.05rem}
+.note{font-size:.82rem;color:var(--sub);margin-top:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:#fff;border-radius:var(--radius);padding:20px}
+.box h3{font-size:1.05rem;color:var(--navy);margin-bottom:8px}
+.box ul{padding-left:1.2em}
+.box li{margin:3px 0;font-size:.93rem}
+.report{background:#fff;border-radius:var(--radius);padding:20px;border-left:6px solid var(--gold)}
+.report .ttl{font-weight:900;color:var(--navy);margin-bottom:8px}
+.report ol{padding-left:1.4em}
+.report li{margin:4px 0;font-size:.93rem}
+.report .tag{display:inline-block;font-size:.75rem;background:var(--navy);color:#fff;border-radius:4px;padding:0 6px;margin-right:6px}
+footer{text-align:center;color:var(--sub);font-size:.8rem;padding:24px 16px 40px}
+@media(max-width:860px){
+  .pillars,.courses,.two{grid-template-columns:1fr}
+  .course.rec{order:-1}
+  .hero-in{flex-direction:column;align-items:flex-start}
+  .chars .a{height:110px}.chars .h{height:100px}
+}
+</style>
+</head>
+<body>
+<div id="login-screen">
+  <div class="lb">
+    <h1>月額プランのご提案</h1>
+    <p class="sub">株式会社東江ガス様 × 楽しくなる合同会社</p>
+    <input type="password" id="pw" placeholder="パスワードを入力" onkeydown="if(event.key==='Enter')doLogin()">
+    <button onclick="doLogin()">ひらく</button>
+    <div class="lerr" id="lerr">パスワードが正しくありません</div>
+  </div>
+</div>
+
+<div id="app">
+  <div class="hero">
+    <button class="logout" onclick="doLogout()">ログアウト</button>
+    <div class="hero-in">
+      <div>
+        <div class="eyebrow">株式会社東江ガス様へのご提案</div>
+        <h1>2027年1月からの<br>月額プランのご提案</h1>
+        <p>管理費などを、ひとつの月額にまとめました。<br>毎月の金額が先に決まり、中身も毎月ご報告します。</p>
+      </div>
+      <div class="chars">
+        <img class="a" src="plan-agarien.png" alt="あがりえん">
+        <img class="h" src="plan-hokamaru.png" alt="ほかまる">
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <h2>3本の柱</h2>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="num">柱 1</span>
+          <h3>守る</h3>
+          <p>ホームページのフォーム、LINE公式、LINEゲームを、いつでも止まらず使える状態に保ちます。</p>
+          <div class="ex">ガスの基本料金と同じ考え方です。使わない月でも、いつでも安心して使える状態にしておくための費用です。</div>
+        </div>
+        <div class="pillar">
+          <span class="num">柱 2</span>
+          <h3>伝える</h3>
+          <p>Instagramの投稿やリール、LINEのお知らせで、東江ガスとあがりえん・ほかまるを、お客さまに届けます。</p>
+          <div class="ex">Instagramに出したものを、LINEでもお知らせします。</div>
+        </div>
+        <div class="pillar">
+          <span class="num">柱 3</span>
+          <h3>楽しませる</h3>
+          <p>LINEゲームや季節の企画で、ファンを増やし、「東江ガスを選ぶ理由」をつくります。</p>
+          <div class="ex">遊びながら、ガスの安全も伝わる形にします。</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3つのコース</h2>
+      <p class="lead">金額はすべて税別・1か月あたりです。</p>
+      <div class="courses">
+        <div class="course">
+          <div class="name">ベーシック</div>
+          <div class="price">10万円<small>／月</small></div>
+          <div class="value">通常の料金で 約11万円分の内容</div>
+          <div class="catch">今の管理に、Instagramの発信を加えた形</div>
+          <ul>
+            <li><span class="k">守る（管理一式）</span><span class="v yes">○</span></li>
+            <li><span class="k">臨時の対応</span><span class="v">別にご相談</span></li>
+            <li><span class="k">Instagram 投稿</span><span class="v">月2回</span></li>
+            <li><span class="k">Instagram リール</span><span class="v">2か月に1本</span></li>
+            <li><span class="k">LINEのお知らせ</span><span class="v">月1回</span></li>
+            <li><span class="k">LINEの季節の企画</span><span class="v no">―</span></li>
+            <li><span class="k">新しいLINEゲーム</span><span class="v no">―</span></li>
+            <li><span class="k">打ち合わせ</span><span class="v">月1回</span></li>
+            <li><span class="k">毎月の簡易な報告</span><span class="v yes">○</span></li>
+          </ul>
+        </div>
+        <div class="course rec">
+          <div class="badge">おすすめ</div>
+          <div class="name">スタンダード</div>
+          <div class="price">20万円<small>／月</small></div>
+          <div class="value">通常の料金で 約25万円分の内容</div>
+          <div class="catch">毎月、あがりえんとほかまるが動くリールが届く形</div>
+          <ul>
+            <li><span class="k">守る（管理一式）</span><span class="v yes">○</span></li>
+            <li><span class="k">臨時の対応</span><span class="v">月1回まで含む</span></li>
+            <li><span class="k">Instagram 投稿</span><span class="v">月2回</span></li>
+            <li><span class="k">Instagram リール</span><span class="v">月2本</span></li>
+            <li><span class="k">LINEのお知らせ</span><span class="v">月2回</span></li>
+            <li><span class="k">LINEの季節の企画</span><span class="v no">―</span></li>
+            <li><span class="k">新しいLINEゲーム</span><span class="v no">―</span></li>
+            <li><span class="k">打ち合わせ</span><span class="v">月2回</span></li>
+            <li><span class="k">毎月の簡易な報告</span><span class="v yes">○</span></li>
+          </ul>
+        </div>
+        <div class="course">
+          <div class="name">プレミアム</div>
+          <div class="price">30万円<small>／月</small></div>
+          <div class="value">通常の料金で 約38万円分の内容</div>
+          <div class="catch">東江ガスさんに集中してお手伝いする形。新しいゲームも</div>
+          <ul>
+            <li><span class="k">守る（管理一式）</span><span class="v yes">○</span></li>
+            <li><span class="k">臨時の対応</span><span class="v">月2回まで・優先</span></li>
+            <li><span class="k">Instagram 投稿</span><span class="v">月4回</span></li>
+            <li><span class="k">Instagram リール</span><span class="v">月2本</span></li>
+            <li><span class="k">LINEのお知らせ</span><span class="v">月2回</span></li>
+            <li><span class="k">LINEの季節の企画</span><span class="v">3か月に1回</span></li>
+            <li><span class="k">新しいLINEゲーム</span><span class="v">2か月に1本</span></li>
+            <li><span class="k">打ち合わせ</span><span class="v">月2回</span></li>
+            <li><span class="k">毎月の簡易な報告</span><span class="v yes">数字のまとめ付き</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">「守る（管理一式）」には、ホームページのフォーム・LINE公式・LINEゲームの管理、月2回の動作確認、小さな直しが入ります。「臨時の対応」は、ホームページが止まったときのLINEでのご案内の切り替えなど、ふだんの管理を超える急ぎの対応です。</p>
+    </section>
+
+    <section>
+      <div class="two">
+        <div class="box">
+          <h3>月額の外になるもの（別にご相談）</h3>
+          <ul>
+            <li>テレビCM・ラジオCMの制作</li>
+            <li>放送料、製作元の実費（グッズなど）</li>
+            <li>ホームページの大きな作り直し</li>
+            <li>各コースの回数を超える分</li>
+          </ul>
+          <p class="note">別にご相談するお仕事の料金は、どのコースでも同じです。</p>
+        </div>
+        <div class="box">
+          <h3>契約とお支払い</h3>
+          <ul>
+            <li>2027年1月から6月までの半年ごとに見直します</li>
+            <li>お支払いは、毎月のほか、半年分・1年分をまとめる形もできます</li>
+            <li>コースは、見直しのときに変えられます</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>毎月の簡易な報告（例）</h2>
+      <p class="lead">何もなかった月も、確かめたことをお知らせします。LINEでお送りします。</p>
+      <div class="report">
+        <div class="ttl">【1月の管理のご報告】</div>
+        <ol>
+          <li><span class="tag">確認</span>1/5と1/19に、ホームページのフォーム・LINEのメニュー・LINEゲームの動きを確かめました。すべて正常です</li>
+          <li><span class="tag">LINE</span>友だち ◯人（先月より＋◯人）。自動応答でよく使われた言葉は「振込先」「コンロ」でした</li>
+          <li><span class="tag">直したこと</span>今月はありませんでした</li>
+          <li><span class="tag">外の変化</span>スマホの更新がありましたが、表示・動きに影響はありませんでした</li>
+          <li><span class="tag">ひとこと</span>春の新生活の時期に合わせたLINEのお知らせを、ご相談させてください</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    楽しくなる合同会社<br>
+    ※あがりえん・ほかまるは商標登録申請中です
+  </footer>
+</div>
+
+<script>
+(function(){
+'use strict';
+var SS='agariegas_session';
+var PW={'makoto2026':1,'agarie2026':1};
+function $(id){return document.getElementById(id);}
+function show(){$('login-screen').style.display='none';$('app').style.display='block';}
+window.doLogin=function(){var pw=$('pw').value.trim();if(!PW[pw]){$('lerr').style.display='block';$('pw').value='';return;}try{sessionStorage.setItem(SS,pw);}catch(e){}show();};
+window.doLogout=function(){try{sessionStorage.removeItem(SS);}catch(e){}$('app').style.display='none';$('login-screen').style.display='flex';$('pw').value='';};
+try{var pw=sessionStorage.getItem(SS);if(pw&&PW[pw]){show();}}catch(e){}
+})();
+</script>
+</body>
+</html>
