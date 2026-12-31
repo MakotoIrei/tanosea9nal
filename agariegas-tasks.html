@@ -198,7 +198,7 @@ body{font-family:'Noto Sans JP',sans-serif;background:var(--gbg);color:var(--tex
 <script>
 (function(){
 'use strict';
-var SK='agariegas_tasks_v77',SS='agariegas_session',CK='agariegas_closed_v1';
+var SK='agariegas_tasks_v78',SS='agariegas_session',CK='agariegas_closed_v1';
 var PW={
   'makoto2026':{role:'admin',disp:'\u7ba1\u7406\u8005\uff08\u697d\u3057\u304f\u306a\u308b\u5408\u540c\u4f1a\u793e\uff09'},
   'agarie2026':{role:'viewer',disp:'\u6771\u6c5f\u5e38\u52d9\uff08\u6771\u6c5f\u30ac\u30b9\uff09'}
@@ -208,14 +208,11 @@ var PW={
 /* ===== 7\u6708\u5206\u306f\u8acb\u6c42\u30fb\u5165\u91d1\u6e08\u307f\u2192ARCHIVE\u3078\u79fb\u52d5 ===== */
 var JUL=[];
 
-/* ===== 今月（2026年12月）の請求予定\uff08\u627f\u8a8d\u6e08\u307f\uff09 ===== */
+/* ===== 今月（2027年1月）の請求予定\uff08\u627f\u8a8d\u6e08\u307f\uff09 ===== */
 var AUG=[
-  {t:'保守・運用費（12月分）公開ページの維持＋対応',d:'',p:10000,tag:'月額'},
-  {t:'LINE公式アカウント 運用サポート（12月分）FAQ自動応答内容更新等',d:'',p:15000,tag:'月額'},
-  {t:'LINE内ゲーム 管理費（12月分）公開の維持・動作確認・軽微な修正',d:'',p:10000,tag:'月額'},
-  {t:'キャラクターグッズ サンプル（シール5種セット 小・大／キーホルダー5種）製作元の実費',d:'',p:10200,tag:'実費',note:'11/20 ご依頼（製作：ドリームワークそてつの森）。12/12 お届け済み。製作元の実費のまま、税込 ¥11,220（税抜 ¥10,200）でご請求します。これまでの見本・イメージのご用意は費用をいただいていません'},
-  {t:'打ち合わせ（維持費のご説明・月額プランのご相談）',d:'2026-12-09',p:5000,tag:'打ち合わせ'},
-  {t:'放送用CD作成（3枚）・受付へお届け（年末年始のラジオCM E・F・G）',d:'2026-12-09',p:12000,tag:'1式',note:'放送の規格（音量・尺）に合わせて仕上げたCDを3枚作成し、受付へお届けします（1枚 ¥3,000×3＋お届け ¥3,000）。代理店が受付で受け取ります'}
+  {t:'保守・運用費（1月分）公開ページの維持＋対応',d:'',p:10000,tag:'月額'},
+  {t:'LINE公式アカウント 運用サポート（1月分）FAQ自動応答内容更新等',d:'',p:15000,tag:'月額'},
+  {t:'LINE内ゲーム 管理費（1月分）公開の維持・動作確認・軽微な修正',d:'',p:10000,tag:'月額'}
 ];
 
 /* ===== 今月 完成しだい計上（仮）承認済み ===== */
@@ -229,13 +226,11 @@ var PROV_TOTAL=PROV.reduce(function(s,i){return s+(i.p||0);},0);
 
 /* ===== \u5358\u767a\u696d\u52d9\uff08\u767a\u6ce8\u30fb\u627f\u8a8d\u5f85\u3061\uff09 ===== */
 var DT=[
-  {id:24,title:'LINE内ゲーム 2本目「あがりえんのガスつなぎパズル」',price:150000,status:'none',desc:'ボンベからおうちまでガスの通り道をつなぐパズル（3ステージ・まめちしき付き）。いまは試作版で、分岐のところなどを修正中です。社内でご確認いただいたご意見を反映して仕上げます。2027年1月分でご請求します（12月分には含みません）。公開後の管理費は、ゲームが2本になっても月¥10,000のままです'},
-  {id:22,title:'正月のテレビCM（RBC・QAB 賀正スポット・10秒・静止画）の制作一式',price:120000,status:'approved',desc:'12/1 ご承認（LINEで）：静止画のA案「ことしも ほかほか、よろしくね！」で放送します。1/1〜1/7の賀正スポットに、あがりえん・ほかまるのオリジナル静止画（声・BGM・サウンドロゴ付き）を流します。【内容】放送用の静止画と音声（10秒）の制作・考査への対応・局の規定に合わせた調整＋Instagram・LINE用の動画2本（11/30朝にお送りしたもの）。放送用素材の実費はかかりません。代理店への入稿は12/17(木)までです'},
-  {id:25,title:'年末年始のラジオCM（クリスマス篇・お正月篇A・お正月篇B／20秒×3本）',price:140000,status:'approved',desc:'12/4 ご承認（LINEで）：3本で放送します。お正月篇は年末用（A）と年明け用（B）の2案をお作りしましたが、料金は2本分のままです（3本分の通常 ¥210,000）。声・BGM・サウンドロゴはテレビCMと共通です。放送の予定：12/21(月)〜12/25(金) クリスマス篇、12/28(月)〜12/31(木) お正月篇A（一年間ありがとう）、1/1(金)〜1/8(金) お正月篇B（あけましておめでとう）。そのあとは今の3本の繰り返しに戻ります。12/4に代理店へ原稿と日程をお送りしました。12/8に代理店の考査が通り、放送できることが決まりました。放送用のCDは、放送の規格に合わせて仕上げ、12/9(水)に受付へお届けします（代理店が受け取り）。CDの制作費は別の項目でご請求します。クリスマス篇とお正月篇Aは、来年もそのままお使いいただけます'},
+  {id:24,title:'LINE内ゲーム 2本目「あがりえんのガスつなぎパズル」',price:150000,status:'none',desc:'ボンベからおうちまでガスの通り道をつなぐパズル（3ステージ・まめちしき付き）。いまは試作版で、分岐のところなどを修正中です。社内でご確認いただいたご意見を反映して仕上げます。1月分でご請求します。公開後の管理費は、ゲームが2本になっても月¥10,000のままです'},
   {id:19,title:'LINE内ゲーム LINE Developers登録（友だち追加必須・お名前表示・抽選の仕組み）',price:50000,status:'none',desc:'プレゼント企画などで「誰が遊んだか」が必要になった段階で追加します'},
-  {id:16,title:'キャラクターグッズ（立体ステッカー・キーホルダー）',price:null,status:'adjust',desc:'10/26 見本の実物とお見積もりをご説明。5つのキャラクターを1シートに入れたドロップスシール（大・小）とキーホルダーのサンプルを11/20に依頼しました。サンプルが届いてから、本番の数量と金額をご相談します'},
+  {id:16,title:'キャラクターグッズ（立体ステッカー・キーホルダー）',price:null,status:'adjust',desc:'10/26 見本の実物とお見積もりをご説明。5つのキャラクターを1シートに入れたドロップスシール（大・小）とキーホルダーのサンプルを12/12にお届けしました。本番の数量をお決めいただければ、お見積もりをお出しします'},
   {id:14,title:'LINEキャンペーン（友だち増加・プレゼント企画）',price:null,status:'adjust',desc:'ゲームとキャラクターグッズを組み合わせたプレゼント企画として、内容とあわせて金額調整中'},
-  {id:20,title:'AI勉強会（社内スタッフ向け）',price:null,status:'adjust',desc:'10/26 ご依頼。半年ほどの講座を想定。導入済みのAIサービス（ドコモ「Stella AI for Biz」）のアカウントを1つご用意いただき、使える範囲を確認したうえで、受講人数に合わせて内容と日程をご提案します。来年（2027年）1月後半ごろ開催予定'},
+  {id:20,title:'AI勉強会（社内スタッフ向け）',price:null,status:'adjust',desc:'10/26 ご依頼。半年ほどの講座を想定。導入済みのAIサービス（ドコモ「Stella AI for Biz」）のアカウントを1つご用意いただき、使える範囲を確認したうえで、受講人数に合わせて内容と日程をご提案します。1月後半ごろ開催予定'},
   {id:12,title:'YouTube公式アカウント立ち上げ',price:50000,status:'none',desc:'飲食店紹介による顧客支援＝販促の柱。立上げ費と動画1本制作費は別'},
   {id:11,title:'定期アンケート（お客さまの声）',price:30000,status:'none',desc:'冬・春など季節ごとにお客さまの声を集め、キャンペーンやラジオCMの内容を決める裏付けにします（アンケートの作成・集計・まとめ）'}
 ];
@@ -259,6 +254,16 @@ var ONGO=[
 /* ===== \u59d4\u8a17\u5951\u7d04\u671f\u9593\u306e\u5b9f\u7e3e\uff082026\u5e744\uff5e6\u6708\u30fb\u8acb\u6c42\u6e08\u307f\uff09 =====
    \u6642\u9593\u306f\u8868\u793a\u3057\u306a\u3044\u3002\u5c4a\u3051\u305f\u4ed5\u4e8b\u306e\u4fa1\u5024\u306e\u8a18\u9332\u3068\u3057\u3066\u6b8b\u3059\u3002 */
 var ARCHIVE=[
+  {m:'2026年12月',billed:322200,note:'保守 ¥10,000 ＋ LINE運用サポート ¥15,000 ＋ LINEゲーム管理費 ¥10,000 ＋ 正月のテレビCM ¥120,000 ＋ 年末年始のラジオCM 3本 ¥140,000 ＋ 放送用CD ¥12,000 ＋ グッズのサンプル実費 ¥10,200 ＋ 打ち合わせ ¥5,000（12/31 送付済・INV-0000000100）',items:[
+  {t:'保守・運用費（12月分）公開ページの維持＋対応',d:'',p:10000,tag:'月額'},
+  {t:'LINE公式アカウント 運用サポート（12月分）FAQ自動応答内容更新等',d:'',p:15000,tag:'月額'},
+  {t:'LINE内ゲーム 管理費（12月分）公開の維持・動作確認・軽微な修正',d:'',p:10000,tag:'月額'},
+  {t:'キャラクターグッズ サンプル（シール5種セット 小・大／キーホルダー5種）製作元の実費',d:'',p:10200,tag:'実費',note:'11/20 ご依頼（製作：ドリームワークそてつの森）。12/12 お届け済み。製作元の実費のまま、税込 ¥11,220（税抜 ¥10,200）でご請求しました。これまでの見本・イメージのご用意は費用をいただいていません'},
+  {t:'打ち合わせ（維持費のご説明・月額プランのご相談）',d:'2026-12-09',p:5000,tag:'打ち合わせ'},
+  {t:'放送用CD作成（3枚）・受付へお届け（年末年始のラジオCM E・F・G）',d:'2026-12-09',p:12000,tag:'1式',note:'放送の規格（音量・尺）に合わせて仕上げたCDを3枚作成し、受付へお届けしました（1枚 ¥3,000×3＋お届け ¥3,000）。代理店が受け取り済みです'},
+  {t:'正月のテレビCM（RBC・QAB 賀正スポット・10秒・静止画）の制作一式',d:'',p:120000,tag:'納品済',note:'12/1 ご承認。静止画のA案「ことしも ほかほか、よろしくね！」。両局ともデータの確認済み。1/1〜1/7に放送'},
+  {t:'年末年始のラジオCM（クリスマス篇・お正月篇A・お正月篇B／20秒×3本）',d:'',p:140000,tag:'納品済',note:'12/4 ご承認。3本で2本分の料金。12/21〜12/25 クリスマス篇、12/28〜12/31 お正月篇A、1/1〜1/8 お正月篇B'}
+  ]},
   {m:'2026年11月',billed:345000,note:'保守 ¥10,000 ＋ LINE運用サポート ¥15,000 ＋ ラジオCM 4本 ¥280,000 ＋ サウンドロゴ ¥0（無償） ＋ 放送用CD ¥15,000 ＋ HP停止中のLINE公式 一時対応 ¥10,000 ＋ LINEゲーム管理費 ¥10,000 ＋ 打ち合わせ ¥5,000（11/30 送付済）',items:[
   {t:'保守・運用費（11月分）公開ページ／Googleフォーム維持',d:'',p:10000,tag:'月額'},
   {t:'LINE公式アカウント 運用サポート（11月分）FAQ自動応答内容更新等',d:'',p:15000,tag:'月額'},
@@ -330,7 +335,7 @@ var ARCHIVE=[
 var ARCHIVE_TOTAL=ARCHIVE.reduce(function(s,a){return s+a.billed;},0);
 var JUL_TOTAL=JUL.reduce(function(s,i){return s+(i.p||0);},0);
 var AUG_TOTAL=AUG.reduce(function(s,i){return s+(i.p||0);},0);
-/* ===== 来月（2027年1月）\u306e\u8acb\u6c42\u4e88\u5b9a\uff08\u627f\u8a8d\u6e08\u307f\uff09 ===== */
+/* ===== 来月（2027年2月）\u306e\u8acb\u6c42\u4e88\u5b9a\uff08\u627f\u8a8d\u6e08\u307f\uff09 ===== */
 var SEP=[
 ];
 var SEP_TOTAL=SEP.reduce(function(s,i){return s+(i.p||0);},0);
@@ -363,7 +368,7 @@ function render(){
 
   var apT=approvedTotal();var curBill=AUG_TOTAL+apT;
   var s='';
-  s+='<div class="scb" style="border-radius:var(--radius)"><div class="sl">今月（2026年12月）\u8acb\u6c42\u4e88\u5b9a</div><div class="sa">'+fp(curBill)+'</div><div class="sd">2026年12月 請求分（完成しだい追加：最大 '+fp(curBill+PROV_TOTAL)+'）</div></div>';
+  s+='<div class="scb" style="border-radius:var(--radius)"><div class="sl">今月（2027年1月）\u8acb\u6c42\u4e88\u5b9a</div><div class="sa">'+fp(curBill)+'</div><div class="sd">2027年1月 請求分（完成しだい追加：最大 '+fp(curBill+PROV_TOTAL)+'）</div></div>';
   $('srow').innerHTML=s;$('srow').style.gridTemplateColumns='1fr';
 
   if(!isA){$('expl').style.display='block';$('expl').innerHTML='\u5404\u696d\u52d9\u306e\u5185\u5bb9\u3068\u91d1\u984d\u3092\u3054\u78ba\u8a8d\u3044\u305f\u3060\u304d<br>\u300c\u627f\u8a8d\u3057\u3066\u9032\u3081\u308b\u300d\u3092\u62bc\u3057\u3066\u3044\u305f\u3060\u304f\u3068<br>\u697d\u3057\u304f\u306a\u308b\u5408\u540c\u4f1a\u793e\u304c\u5236\u4f5c\u306b\u7740\u624b\u3057\u307e\u3059\u3002<br>\u3054\u627f\u8a8d\u3044\u305f\u3060\u3044\u305f\u5358\u767a\u696d\u52d9\u306e\u307f\u3092\u8acb\u6c42\u3044\u305f\u3057\u307e\u3059\u3002';}else{$('expl').style.display='none';}
@@ -373,7 +378,7 @@ function render(){
 
   var h='';
   /* --- \u4eca\u6708\uff088\u6708\uff09\u306e\u8acb\u6c42\u4e88\u5b9a --- */
-  h+='<div class="sec"><div class="shdr"><span class="stitle">今月（2026年12月）\u306e\u8acb\u6c42\u4e88\u5b9a</span><span class="sbdg gn">\u5c0f\u8a08 '+fp(curBill)+'</span></div>';
+  h+='<div class="sec"><div class="shdr"><span class="stitle">今月（2027年1月）\u306e\u8acb\u6c42\u4e88\u5b9a</span><span class="sbdg gn">\u5c0f\u8a08 '+fp(curBill)+'</span></div>';
   AUG.forEach(function(i){
     h+='<div class="cmc"><div class="cmt">'+esc(i.t);
     if(i.d)h+='<div class="cml">'+fd(i.d)+'</div>';
@@ -401,7 +406,7 @@ function render(){
 
   /* --- \u6765\u6708\uff089\u6708\uff09\u306e\u8acb\u6c42\u4e88\u5b9a --- */
   if(SEP.length>0){
-    h+='<div class="sec"><div class="shdr"><span class="stitle">来月（2027年1月）\u306e\u8acb\u6c42\u4e88\u5b9a</span><span class="sbdg bl">\u5c0f\u8a08 '+fp(SEP_TOTAL)+'</span></div>';
+    h+='<div class="sec"><div class="shdr"><span class="stitle">来月（2027年2月）\u306e\u8acb\u6c42\u4e88\u5b9a</span><span class="sbdg bl">\u5c0f\u8a08 '+fp(SEP_TOTAL)+'</span></div>';
     SEP.forEach(function(i){
       h+='<div class="cmc" style="border-left-color:var(--gold,#F5C842)"><div class="cmt">'+esc(i.t);
       if(i.note)h+='<div class="cml">'+esc(i.note)+'</div>';
@@ -413,9 +418,9 @@ function render(){
     h+='</div>';
   }
 
-  /* --- 制作中（承認済み・1月以降に請求） --- */
+  /* --- 制作中（承認済み・2月以降に請求） --- */
   if(WIP.length>0){
-    h+='<div class="sec"><div class="shdr"><span class="stitle">制作中（承認済み・1月以降に請求）</span></div>';
+    h+='<div class="sec"><div class="shdr"><span class="stitle">制作中（承認済み・2月以降に請求）</span></div>';
     WIP.forEach(function(i){
       h+='<div class="cmc" style="border-left-color:var(--green)"><div class="cmt">'+esc(i.t);
       if(i.note)h+='<div class="cml">'+esc(i.note)+'</div>';
@@ -445,15 +450,15 @@ function render(){
   h+='<div style="height:60px"></div>';$('main').innerHTML=h;
 
   var f='';
-  f+='<div class="fi"><div class="fl">今月（2026年12月）\u8acb\u6c42\u4e88\u5b9a</div><div class="fa wh">'+fp(curBill)+'</div></div>';
+  f+='<div class="fi"><div class="fl">今月（2027年1月）\u8acb\u6c42\u4e88\u5b9a</div><div class="fa wh">'+fp(curBill)+'</div></div>';
   $('foot').innerHTML=f;
 }
 
 function rC(list){var h='';var idx=0;list.forEach(function(t){idx++;var cls='tk';if(t.status==='approved')cls+=' ap';else if(t.status==='held'||t.status==='adjust')cls+=' ho';else if(t.status==='rejected')cls+=' rj';h+='<div class="'+cls+'"><div class="tkh"><div class="tkn">'+idx+'</div><div class="tkb">';h+='<div class="tp">'+(t.price!=null?fp(t.price):'\u8abf\u6574\u4e2d')+'</div>';h+='<div class="tt">'+esc(t.title)+'</div>';if(t.desc)h+='<div class="td">'+esc(t.desc)+'</div>';if(t.status!=='none'){var lb=t.status==='approved'?'\u627f\u8a8d\u6e08\u307f':t.status==='held'?'\u4fdd\u7559\u4e2d':t.status==='adjust'?'金額調整中':'\u898b\u9001\u308a';h+='<div class="sttag '+(t.status==='adjust'?'ho':t.status.substring(0,2))+'">'+lb+'</div>';}h+='</div></div>';if(t.status==='adjust'){}else if(t.status==='none'){h+='<div class="tka"><button class="ba bap" onclick="setStatus('+t.id+',\'approved\')">\u627f\u8a8d\u3057\u3066\u9032\u3081\u308b</button><div class="brow"><button class="ba bho" onclick="setStatus('+t.id+',\'held\')">\u4fdd\u7559\u30fb\u691c\u8a0e\u4e2d</button><button class="ba brj" onclick="setStatus('+t.id+',\'rejected\')">\u4eca\u56de\u306f\u898b\u9001\u308a</button></div></div>';}else{h+='<div class="tka"><button class="ba bun" onclick="setStatus('+t.id+',\'none\')">\u21a9 \u9078\u629e\u3092\u53d6\u308a\u6d88\u3059</button></div>';}h+='</div>';});return h;}
 
 /* ===== \u7ba1\u7406\u8005\u6a5f\u80fd ===== */
-window.showClose=function(){var apT=approvedTotal();var curBill=AUG_TOTAL+apT;var h='<h2>\ud83d\udd12 \u8acb\u6c42\u78ba\u5b9a\uff08\u4eca\u6708\uff09</h2>';h+='<p>今月（2026年12月）\u8acb\u6c42\u4e88\u5b9a\uff1a<strong>'+fp(curBill)+'</strong></p>';var pe=tasks.filter(function(t){return t.status==='none'||t.status==='held';}).length;if(pe>0)h+='<p style="color:var(--orange)">\u26a0 \u672a\u78ba\u8a8d '+pe+'\u4ef6</p>';h+='<div class="macts"><button class="mb cn" onclick="closeMo()">\u9589\u3058\u308b</button></div>';$('mbox').innerHTML=h;$('mo').classList.add('show');};
-window.showExport=function(){var lines=['\u533a\u5206,\u5185\u5bb9,\u91d1\u984d,\u65e5\u4ed8,\u30b9\u30c6\u30fc\u30bf\u30b9'];WIP.forEach(function(i){lines.push('制作中（1月以降）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+',,'+(i.tag||''));});PROV.forEach(function(i){lines.push('今月（完成しだい）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+',,'+(i.tag||''));});AUG.forEach(function(i){lines.push('今月（12月）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+','+(i.d||'')+','+(i.tag||''));});SEP.forEach(function(i){lines.push('来月（1月）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+','+(i.d||'')+','+(i.tag||''));});approvedList().forEach(function(t){lines.push('\u4eca\u6708\u627f\u8a8d\u5358\u767a,"'+(t.title||'').replace(/"/g,'""')+'",'+(t.price||0)+',,\u627f\u8a8d');});pendingList().forEach(function(t){var st=t.status==='held'?'\u4fdd\u7559':t.status==='rejected'?'\u898b\u9001\u308a':'\u672a\u5bfe\u5fdc';lines.push('\u5358\u767a\u767a\u6ce8,"'+(t.title||'').replace(/"/g,'""')+'",'+(t.price||0)+',,'+st);});ARCHIVE.forEach(function(a){lines.push('\u5b9f\u7e3e\u8acb\u6c42\u6e08,"'+a.m+'",'+a.billed+',,\u8acb\u6c42\u6e08\u307f');});var blob=new Blob(['\uFEFF'+lines.join('\n')],{type:'text/csv;charset=utf-8'});var u=URL.createObjectURL(blob);var a=document.createElement('a');a.href=u;a.download='\u6771\u6c5f\u30ac\u30b9_\u5358\u767a\u696d\u52d9_'+(new Date().toISOString().slice(0,10))+'.csv';a.click();URL.revokeObjectURL(u);};
+window.showClose=function(){var apT=approvedTotal();var curBill=AUG_TOTAL+apT;var h='<h2>\ud83d\udd12 \u8acb\u6c42\u78ba\u5b9a\uff08\u4eca\u6708\uff09</h2>';h+='<p>今月（2027年1月）\u8acb\u6c42\u4e88\u5b9a\uff1a<strong>'+fp(curBill)+'</strong></p>';var pe=tasks.filter(function(t){return t.status==='none'||t.status==='held';}).length;if(pe>0)h+='<p style="color:var(--orange)">\u26a0 \u672a\u78ba\u8a8d '+pe+'\u4ef6</p>';h+='<div class="macts"><button class="mb cn" onclick="closeMo()">\u9589\u3058\u308b</button></div>';$('mbox').innerHTML=h;$('mo').classList.add('show');};
+window.showExport=function(){var lines=['\u533a\u5206,\u5185\u5bb9,\u91d1\u984d,\u65e5\u4ed8,\u30b9\u30c6\u30fc\u30bf\u30b9'];WIP.forEach(function(i){lines.push('制作中（2月以降）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+',,'+(i.tag||''));});PROV.forEach(function(i){lines.push('今月（完成しだい）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+',,'+(i.tag||''));});AUG.forEach(function(i){lines.push('今月（1月）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+','+(i.d||'')+','+(i.tag||''));});SEP.forEach(function(i){lines.push('来月（2月）,"'+(i.t||'').replace(/"/g,'""')+'",'+(i.p||0)+','+(i.d||'')+','+(i.tag||''));});approvedList().forEach(function(t){lines.push('\u4eca\u6708\u627f\u8a8d\u5358\u767a,"'+(t.title||'').replace(/"/g,'""')+'",'+(t.price||0)+',,\u627f\u8a8d');});pendingList().forEach(function(t){var st=t.status==='held'?'\u4fdd\u7559':t.status==='rejected'?'\u898b\u9001\u308a':'\u672a\u5bfe\u5fdc';lines.push('\u5358\u767a\u767a\u6ce8,"'+(t.title||'').replace(/"/g,'""')+'",'+(t.price||0)+',,'+st);});ARCHIVE.forEach(function(a){lines.push('\u5b9f\u7e3e\u8acb\u6c42\u6e08,"'+a.m+'",'+a.billed+',,\u8acb\u6c42\u6e08\u307f');});var blob=new Blob(['\uFEFF'+lines.join('\n')],{type:'text/csv;charset=utf-8'});var u=URL.createObjectURL(blob);var a=document.createElement('a');a.href=u;a.download='\u6771\u6c5f\u30ac\u30b9_\u5358\u767a\u696d\u52d9_'+(new Date().toISOString().slice(0,10))+'.csv';a.click();URL.revokeObjectURL(u);};
 window.closeMo=function(){$('mo').classList.remove('show');};
 })();
 </script>
